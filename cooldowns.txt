@@ -9,6 +9,41 @@ Goals:
 
 ----
 
+"HOME" COOLDOWN (1:58)
+Structure: 16 → 32 → 32 → 40 → 32 → bow
+Feel: Warm, Gentle, Soulful
+
+Song: Home (Good Neighbours)
+
+INTRO [00:00]
+16  Settle down and breathe, roll shoulders
+
+VERSE [00:12 - vocal]
+32  L quad (16)
+    L foot behind → side stretch (16)
+
+CHORUS [00:37]
+32  L hamstring (16)
+    R hamstring (16)
+
+VERSE 2 [01:02]
+32  R quad (16)
+    R foot behind → side stretch (16)
+    
+EXTRA 8 beats [1:26]
+8   Goddess pose (4) → arms wide (4)
+
+CHORUS [1:33]
+32  Circle up, stand tall, hands together (8)
+    Hands reach to corners (8)
+    Back to goddess (8)
+    Hands forward, back rounds (8)
+   
+FINISH [1:58]
+Bow
+
+---
+
 "SAPPHIRE" COOLDOWN (02:00)
 Structure: (32 → 16 → 32) → (32 → 16 → 32) → 32 → bow
 Feel: Romantic, Upbeat
