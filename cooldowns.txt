@@ -1,0 +1,200 @@
+Short no-mats cooldowns for BODYCOMBAT 45 mins classes
+Devised by Nick Moore <nick@nickmoore.net>
+
+Goals:
+- Alternative choreography using existing cooldown tracks
+- Standing moves only -- no need to get mats out
+- About 2 minutes long, for use at the end of a 45 minutes class
+- Flow with the music and end at a high point
+
+----
+
+"SAPPHIRE" COOLDOWN (02:00)
+Structure: (32 → 16 → 32) → (32 → 16 → 32) → 32 → bow
+Feel: Romantic, Upbeat
+
+Song: Sapphire (Ed Sheeran)
+Release: BODYCOMBAT 106, Track 10
+
+VERSE [00:00 - you're glowing]
+32  L arm across - shoulder stretch (16)
+    L tricep → look right (16)
+16  L foot behind → side stretch
+
+CHORUS [00:30 - (sapphire!) touching...]
+32  L foot forward → hamstring (16)
+    L quad (16)
+
+VERSE [00:50]
+32  R arm across - shoulder stretch (16)
+    R tricep → look right (16)
+16  R foot behind → side stretch
+
+CHORUS [1:20]
+32  R foot forward → hamstring (16)
+    R quad (16)
+
+BRIDGE [1:40]
+32  Arms forward – upper back (16)
+    Arms back – chest (16)
+
+FINISH [02:00]
+Bow
+
+----
+
+"ORDINARY" COOLDOWN (1:52)
+Structure: 16 → (32 → 16) → 2×32 → (32 → 16) → 32 → bow
+Feel: Dramatic, Inspiring
+
+Song: Ordinary (Alex Warren)
+Release: BODYCOMBAT 105, Track 10
+
+INTRO [00:00 - guitar]
+16  Settle down and breathe, roll shoulders
+
+VERSE [00:08 - vocal]
+32  L foot forward → hamstring (16)
+    → Back leg – calf (16)
+16  → Chest up – hip flexor (16)
+
+CHORUS [00:34 - drums]
+32  Quad LEFT (16)
+    L foot behind → side stretch (16)
+32  Quad RIGHT (16)
+    R foot behind → side stretch (16)
+
+VERSE [01:09]
+32  R foot forward → hamstring (16)
+    → Back leg – calf (16)
+16  → Chest up – hip flexor (16)
+
+CHORUS [1:34]
+32  Arms forward – upper back (16)
+    Arms back – chest (16)
+
+FINISH [01:52]
+Bow
+
+----
+
+"MISSING OUT" COOLDOWN (1:26)
+Structure: 16 → 5×32 → bow
+Feel: Ethereal, Calm
+
+Song: Missing Out (The Ivy)
+Release: BODYCOMBAT 95, Track 10
+
+INTRO [00:00]
+16  Settle down and breathe
+
+BUILD [00:16]
+32  Reach arms forward – stretch back (16)
+    Reach arms behind – open chest (16)
+
+32  Shoulder stretch LEFT (16)
+    Shoulder stretch RIGHT (16)
+
+SETTLE [00:47]
+32  Hamstring LEFT (16)
+    Hamstring RIGHT (16)
+
+32  Quad LEFT (16)
+    Quad RIGHT (16)
+
+32  R foot behind → LEFT side stretch (16)
+    L foot behind → RIGHT side stretch (16)
+
+FINISH [01:26]
+Bow
+
+----
+
+"WAIT TILL YOU SEE MY SMILE" COOLDOWN (2:24)
+Structure: 4×32 → 16 → 4×32 → 16 → bow
+Feel: Warm, Uplifting
+
+Song: Wait Till You See My Smile (Alicia Keys)
+Release: BODYCOMBAT 46, Track 10
+
+BUILD [00:00]
+32  Settle down and breathe (16)
+    Palms up (8) → palms down (8)
+
+32  Hug yourself (16)
+    Open chest (16)
+
+32  Forward fold (16)
+    Roll up, arms high (16)
+
+32  Tricep LEFT + head turns RIGHT (16)
+    Tricep RIGHT + head turns LEFT (16)
+
+TRANSITION [1:04]
+16  Head down (8)
+    Head up (8)
+
+SETTLE [1:12]
+32  Adductor – weight in LEFT (16)
+    Adductor – weight in RIGHT (16)
+
+32  Hamstring LEFT (16)
+    Hamstring RIGHT (16)
+
+32  Quad LEFT (16)
+    Quad RIGHT (16)
+
+32  R foot behind → LEFT side stretch (16)
+    L foot behind → RIGHT side stretch (16)
+
+FINAL 16 [2:16]
+16  Palms up (8)
+    → Lower to Fist into palm (8)
+
+FINISH [2:24]
+Bow
+
+----
+
+"TOP GUN ANTHEM" COOLDOWN (2:35)
+Structure: 8 + 16 → 8×32 → bow
+Feel: Strong, Ceremonial, Uplifting
+
+Song: Top Gun Anthem
+Release: BODYCOMBAT 21, Track 10
+
+INTRO [00:00 - quiet, brooding]
+8   Settle
+16  Breathe in, palm UP (8)
+    Breathe out, palm DOWN (8)
+
+GUITAR [00:14 - building]
+32  Hug yourself and strecth back (16)
+    Arms out wide stretch chest (16)
+32  Forward fold (16)
+    Roll up, arms out to corners (16)
+
+GUITAR [00:51 - rebuilding, deeper]
+32  L TRICEP, look away (16)
+    R TRICEP, look away (16)
+
+PIANO [01:09 - uplifting to climax]
+32  L inner thigh (16)
+    R inner thigh (16)
+
+GUITAR [01:25 - emphatic]
+32  R HAMSTRING (16)
+    L HAMSTRING( 16)
+
+32  L QUAD (16)
+    R QUAD (16)
+
+GUITAR [02:02 - rebuilding, deeper]
+32  R foot behind - SIDE STRETCH (16)
+    L foot behind - SIDE STRETCH (16)
+
+PIANO [02:19 - uplifting to climax]
+32  Arms circle overhead palms together, point R, point L, center (32)    
+
+FINISH [02:35]
+Bow
