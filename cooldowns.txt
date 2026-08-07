@@ -13,6 +13,7 @@ Goals:
 Structure: 16 → 32 → 32 → 40 → 32 → bow
 
 Song: Home (Good Neighbours)
+Release: BODYCOMBAT 107, Track 10
 
 INTRO [00:00]
 16  Settle down and breathe, roll shoulders
@@ -137,6 +138,37 @@ SETTLE [00:47]
     L foot behind → RIGHT side stretch (16)
 
 FINISH [01:26]
+Bow
+
+----
+
+"THE CHAMPION" COOLDOWN (1:40)
+Sructure: 16 → (32 → 16) → 40 → (32 → 16) → bow
+
+Song: The Champion (Carrie Underwood feat. Ludacris)
+Release: BODYCOMBAT 77, Track 10
+
+INTRO [00:00]
+8	Settle & breathe
+
+VERSE [00:10]
+32  Hamstring LEFT (16)
+    Hamstring RIGHT (16)
+16  Arms FORWARD (8)
+	Arms OPEN (8)
+
+CHORUS [00:42]
+40  Inner thigh drop to RIGHT (16)
+    → to LEFT (16)
+	Re-centre (8)
+
+VERSE [01:08]    
+32  Step LEFT forward & palm push → R CALF stretch + L TRICEP (16)
+	Step RIGHT forward & palm push → L CALF stretch + R TRICEP (16)
+	
+16  Front stance, circle arms to corners
+
+FINISH [1:40]
 Bow
 
 ----
