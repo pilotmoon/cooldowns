@@ -11,7 +11,6 @@ Goals:
 
 "HOME" COOLDOWN (1:58)
 Structure: 16 → 32 → 32 → 40 → 32 → bow
-Feel: Warm, Gentle, Soulful
 
 Song: Home (Good Neighbours)
 
@@ -46,7 +45,6 @@ Bow
 
 "SAPPHIRE" COOLDOWN (02:00)
 Structure: (32 → 16 → 32) → (32 → 16 → 32) → 32 → bow
-Feel: Romantic, Upbeat
 
 Song: Sapphire (Ed Sheeran)
 Release: BODYCOMBAT 106, Track 10
@@ -80,7 +78,6 @@ Bow
 
 "ORDINARY" COOLDOWN (1:52)
 Structure: 16 → (32 → 16) → 2×32 → (32 → 16) → 32 → bow
-Feel: Dramatic, Inspiring
 
 Song: Ordinary (Alex Warren)
 Release: BODYCOMBAT 105, Track 10
@@ -115,7 +112,6 @@ Bow
 
 "MISSING OUT" COOLDOWN (1:26)
 Structure: 16 → 5×32 → bow
-Feel: Ethereal, Calm
 
 Song: Missing Out (The Ivy)
 Release: BODYCOMBAT 95, Track 10
@@ -147,7 +143,6 @@ Bow
 
 "WAIT TILL YOU SEE MY SMILE" COOLDOWN (2:24)
 Structure: 4×32 → 16 → 4×32 → 16 → bow
-Feel: Warm, Uplifting
 
 Song: Wait Till You See My Smile (Alicia Keys)
 Release: BODYCOMBAT 46, Track 10
@@ -193,7 +188,6 @@ Bow
 
 "TOP GUN ANTHEM" COOLDOWN (2:35)
 Structure: 8 + 16 → 8×32 → bow
-Feel: Strong, Ceremonial, Uplifting
 
 Song: Top Gun Anthem
 Release: BODYCOMBAT 21, Track 10
